@@ -12,4 +12,8 @@ add_executable(lab4 labs/4/main.cpp)
 add_executable(lab5 labs/5/main.cpp)
 add_executable(lab5_1 labs/5.1/main.cpp)
 add_executable(lab6 labs/6/main.cpp)
+add_executable(lab7_udp_server labs/7/udp_server.cpp)
+add_executable(lab7_udp_client labs/7/udp_client.cpp)
+add_executable(lab7_tcp_server labs/7/tcp_server.cpp)
+add_executable(lab7_tcp_client labs/7/tcp_client.cpp)
 

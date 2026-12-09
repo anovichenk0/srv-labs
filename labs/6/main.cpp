@@ -98,6 +98,7 @@ int main() {
     auto coro = long_computation(TOTAL_STEPS);
 
     while (!coro.done()) {
+
         coro.resume();
         int progress = coro.get_value();
         print_progress(progress, TOTAL_STEPS);
